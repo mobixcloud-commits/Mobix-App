@@ -1,0 +1,7 @@
+.firebase/
+*-debug.log
+node_modules/
+# never commit shop backups or service account keys
+*backup*.json
+*serviceAccount*.json
+*adminsdk*.json
